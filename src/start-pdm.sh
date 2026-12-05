@@ -117,7 +117,7 @@ chown -R root:root /etc/proxmox-datacenter-manager/acme
 chmod 1770 /etc/proxmox-datacenter-manager
 chmod 750 /etc/proxmox-datacenter-manager/auth /etc/proxmox-datacenter-manager/access
 chmod -R 700 /etc/proxmox-datacenter-manager/acme
-chown root:root /etc/proxmox-datacenter-manager
+chown root:www-data /etc/proxmox-datacenter-manager
 
 # ============================================================================
 # Start rsyslog (container logging)
